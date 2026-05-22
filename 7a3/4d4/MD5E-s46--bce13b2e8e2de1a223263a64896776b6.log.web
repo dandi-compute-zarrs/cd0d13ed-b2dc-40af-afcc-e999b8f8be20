@@ -1,0 +1,4 @@
+1779425897s 1 https://dandiarchive.s3.amazonaws.com/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/extensions/quality_metrics/metrics/isi_violations_count/0?versionId=NksmYiVXi7BP3ZwrYvwk8scI31ihpEAk
+1779425897s 1 https://api.dandiarchive.org/api/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Fisi_violations_count%2F0&download=true
+1779425897s 1 https://dandiarchive.s3.amazonaws.com/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/extensions/quality_metrics/metrics/rp_violations/0?versionId=O5apaDpinHE1_R8DKKBCX0KNfWyJTSXg
+1779425897s 1 https://api.dandiarchive.org/api/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Frp_violations%2F0&download=true

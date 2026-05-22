@@ -1,0 +1,4 @@
+1779425897s 1 https://dandiarchive.s3.amazonaws.com/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/extensions/quality_metrics/metrics/index/0?versionId=5TpTdQOYXtcmOUgorMB.vmHjOx6RWHRH
+1779425897s 1 https://api.dandiarchive.org/api/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Findex%2F0&download=true
+1779425897s 1 https://dandiarchive.s3.amazonaws.com/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/extensions/template_metrics/metrics/index/0?versionId=d_4t_6iburIbqhzGI5tNLBttbnUykQQj
+1779425897s 1 https://api.dandiarchive.org/api/zarr/cd0d13ed-b2dc-40af-afcc-e999b8f8be20/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Findex%2F0&download=true
